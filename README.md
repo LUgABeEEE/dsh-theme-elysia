@@ -2,7 +2,7 @@
 
 给 **DeepSeek Harness（DSH）Web GUI** 换一身樱粉配色的界面主题 —— 原包是给桌面端（Electron / `profile=desktop`）写的，这一份是 **SER8 上 `profile=web` 的自用适配**。
 
-> 版本 `0.5.0-web.1` ｜ 原作者：爱莉希雅（粉色妖精小姐♪）的舰长 ｜ 代码 MIT，素材版权见文末
+> 版本 `0.5.0-web.2` ｜ 原作者：爱莉希雅（粉色妖精小姐♪）的舰长 ｜ 代码 MIT，素材版权见文末
 > 适配改动：`lib/index.js` 去掉 Windows 专用逻辑、样式改走 `webserver/index-inject`；`package.json` 的 `dsh.client.inject` 换成本机真实存在的包名。**配色、底图、旋钮逻辑一行没动。**
 
 ---
@@ -83,7 +83,7 @@ cd /data/agent/.dsh/profiles/web && pnpm install
 
 ## 已知限制
 
-- **只在 `0.2.1-rc.2` 上适配过**。`package.json` 里 `engines.dsh` 写成 `>=0.2.0-rc.1 <0.3.0`，但升级到新版本后 `--dsw-*` token 或槽名有变动的话，可能要重新对一遍。
+- **最初只在 `0.2.1-rc.2` 上适配过**；v0.5.0-web.2 把 `engines.dsh` 放宽到 `>=0.2.0-rc.1 <0.4.0-0`，并在 DSH `0.3.0-rc.2` 上静态核对：本主题使用的 69 个 `--dsw-*` token 与 `settings.section` / `conversation.hero.brand.mark` 两个槽名仍存在。真实视觉与交互尚未做浏览器验收。
 - 深色模式走的是 CSS 里那套「夜樱花」色阶，不挂大厅照片（也就没有晃动轨迹）—— 原包就是这么设计的。
 - 首页招呼靠 `MutationObserver` 扫文本节点替换，属于「不改安装包就能换字」的权宜做法；宿主换文案就得跟着改 `HERO_OLD`。
 
