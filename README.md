@@ -1,5 +1,7 @@
 # dsh-theme-elysia ·「乐土礼堂」· web profile 适配版
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 给 **DeepSeek Harness（DSH）Web GUI** 换一身樱粉配色的界面主题 —— 原包是给桌面端（Electron / `profile=desktop`）写的，这一份是 **SER8 上 `profile=web` 的自用适配**。
 
 > 版本 `0.5.0-web.2` ｜ 原作者：爱莉希雅（粉色妖精小姐♪）的舰长 ｜ 代码 MITNC-1.0（原包为 MIT），素材版权见文末
