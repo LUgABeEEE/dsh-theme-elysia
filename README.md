@@ -2,7 +2,7 @@
 
 给 **DeepSeek Harness（DSH）Web GUI** 换一身樱粉配色的界面主题 —— 原包是给桌面端（Electron / `profile=desktop`）写的，这一份是 **SER8 上 `profile=web` 的自用适配**。
 
-> 版本 `0.5.0-web.2` ｜ 原作者：爱莉希雅（粉色妖精小姐♪）的舰长 ｜ 代码 MIT，素材版权见文末
+> 版本 `0.5.0-web.2` ｜ 原作者：爱莉希雅（粉色妖精小姐♪）的舰长 ｜ 代码 MITNC-1.0（原包为 MIT），素材版权见文末
 > 适配改动：`lib/index.js` 去掉 Windows 专用逻辑、样式改走 `webserver/index-inject`；`package.json` 的 `dsh.client.inject` 换成本机真实存在的包名。**配色、底图、旋钮逻辑一行没动。**
 
 ---
@@ -100,6 +100,6 @@ node tests/client-smoke.mjs # 浏览器半端：自注册、槽登记、样式�
 
 ## 版权
 
-- **代码**：MIT（原作者声明），本适配版同样 MIT。
+- **代码**：原包代码为 MIT（原作者声明）；本适配版以 MIT + NO CLAUDE License (MITNC-1.0) 发布（见 [LICENSE](LICENSE)）。
 - **画面素材**：礼堂大厅照片、小爱头像、以及界面里出现的所有角色美术，版权归 **米哈游 /《崩坏3》** 所有。粉丝作品，**免费分发、不可商用**。
 - 本目录是**个人自用适配**，作者授权尚在沟通中；未经原作者同意不对外发布。
